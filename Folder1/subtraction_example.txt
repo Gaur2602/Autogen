@@ -1,0 +1,15 @@
+Basic Subtraction Problem Explanation:
+
+The problem is to find the result of 8 - 4.
+
+Step-by-Step Solution:
+1. Start with the number 8.
+2. Subtract 4 from 8.
+
+Mathematical Representation:
+8 - 4 = ?
+
+Perform the subtraction by taking 4 away from 8, which leaves you with 4.
+
+Final Answer:
+8 - 4 = 4
